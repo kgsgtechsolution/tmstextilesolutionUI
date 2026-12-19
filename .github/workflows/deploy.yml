@@ -1,0 +1,79 @@
+
+name: Build and Deploy Website
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: tms-website-source
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: tms-website-source/package-lock.json
+
+      - name: Install Dependencies
+        run: npm ci
+
+      # next build exports the static site to ./out and relativize.mjs
+      # rewrites asset paths (renames _next to assets).
+      - name: Build Next.js Static Site
+        run: npm run build
+        env:
+          NEXT_TELEMETRY_DISABLED: 1
+
+      - name: Verify Build Output
+        run: |
+          if [ ! -f out/index.html ]; then
+            echo "Build output out/index.html not found!"
+            exit 1
+          fi
+
+      - name: Prepare GitHub Pages
+        run: |
+          cp out/index.html out/404.html
+          touch out/.nojekyll
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Website Build
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: tms-website-source/out
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    runs-on: ubuntu-latest
+    needs: build
+
+    steps:
+      - name: Deploy Website
+        id: deployment
+        uses: actions/deploy-pages@v4
