@@ -10,9 +10,9 @@ const deva = Noto_Sans_Devanagari({ weight: '600', subsets: ['devanagari'], vari
 const ta = Noto_Sans_Tamil({ weight: '600', subsets: ['tamil'], variable: '--font-ta', preload: false });
 const barlow = Barlow({ weight: ['500', '600', '700', '800'], subsets: ['latin'], variable: '--font-barlow' });
 
-const SEO_TITLE = 'TMS Textile Monitoring System for Air-Jet Looms | Texotron';
+const SEO_TITLE = 'TMS Textile Solution | Loom Monitoring System by Texotron';
 const SEO_DESCRIPTION =
-  'TMS by Texotron is a textile loom monitoring system for air-jet weaving. See efficiency, stops, cloth and warp left for every loom, live on your phone.';
+  'TMS Textile Solution makes Texotron, a loom monitoring system for air-jet weaving. See efficiency, stops, cloth and warp left for every loom, live on your phone.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(BRAND.url),
