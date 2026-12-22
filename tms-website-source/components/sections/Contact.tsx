@@ -46,6 +46,18 @@ export function Contact() {
                 {CONTACT.email}
               </a>
             </p>
+            <a
+              href={CONTACT.instagram.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-6 inline-flex max-w-full items-center gap-3 rounded-xl border border-white/25 bg-black/60 px-5 py-3 text-[15px] text-white transition hover:border-thread"
+            >
+              <InstagramIcon className="h-6 w-6 shrink-0" />
+              <span className="min-w-0">
+                <span className="block text-[12px] text-white/60">Follow us on Instagram</span>
+                <span className="block break-words font-semibold">{CONTACT.instagram.handle}</span>
+              </span>
+            </a>
           </Reveal>
 
           <Reveal className="glass pointer-events-auto rounded-[28px] p-5 md:p-7" delay={0.1}>
@@ -130,6 +142,10 @@ export function Contact() {
               <button type="button" onClick={() => scrollToId('contact')} className="hover:text-white">
                 Book a demo
               </button>
+              <a href={CONTACT.instagram.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 hover:text-white">
+                <InstagramIcon className="h-4 w-4" />
+                Instagram
+              </a>
             </nav>
           </div>
           <div aria-hidden className="tms-wordmark mt-8 select-none text-center font-display text-[30vw] font-extrabold leading-[0.8] md:text-[22vw]">
@@ -140,6 +156,16 @@ export function Contact() {
         </footer>
       </div>
     </section>
+  );
+}
+
+function InstagramIcon({ className }: { className?: string }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden>
+      <rect x="3" y="3" width="18" height="18" rx="5" />
+      <circle cx="12" cy="12" r="4.2" />
+      <circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" stroke="none" />
+    </svg>
   );
 }
 
