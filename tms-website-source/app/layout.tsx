@@ -21,6 +21,8 @@ export const metadata: Metadata = {
   applicationName: 'TMS Textile Solution',
   alternates: { canonical: BRAND.url },
   robots: { index: true, follow: true },
+  // Google Search Console ownership. Keep it: removing it ends the verification.
+  verification: { google: 'NEu4COfdFgDx4Rt43r-R4CdFU-rYWuJlR_PYxYrFp3g' },
   openGraph: { title: SEO_TITLE, description: SEO_DESCRIPTION, type: 'website', url: BRAND.url, siteName: 'TMS Textile Solution', locale: 'en_IN' },
   twitter: { card: 'summary_large_image', title: SEO_TITLE, description: SEO_DESCRIPTION },
 };
