@@ -47,10 +47,19 @@ export function Contact() {
               </a>
             </p>
             <a
+              href={CONTACT.instagram.message}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="grad-btn mt-6 flex w-fit max-w-full items-center gap-3 rounded-xl px-5 py-3.5 text-[15px] font-semibold text-white"
+            >
+              <InstagramIcon className="h-6 w-6 shrink-0" />
+              Message us for a demo
+            </a>
+            <a
               href={CONTACT.instagram.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-6 inline-flex max-w-full items-center gap-3 rounded-xl border border-white/25 bg-black/60 px-5 py-3 text-[15px] text-white transition hover:border-thread"
+              className="mt-3 inline-flex max-w-full items-center gap-3 rounded-xl border border-white/25 bg-black/60 px-5 py-3 text-[15px] text-white transition hover:border-thread"
             >
               <InstagramIcon className="h-6 w-6 shrink-0" />
               <span className="min-w-0">
