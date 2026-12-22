@@ -1,6 +1,6 @@
 'use client';
 import { useState } from 'react';
-import { CONTACT, NAV } from '@/lib/content';
+import { BRAND, CONTACT, NAV } from '@/lib/content';
 import { Logo } from '@/components/ui/Logo';
 import { Reveal, SplitHeading } from '@/components/ui/Primitives';
 import { scrollToId } from '@/components/Providers';
@@ -151,7 +151,7 @@ export function Contact() {
           <div aria-hidden className="tms-wordmark mt-8 select-none text-center font-display text-[30vw] font-extrabold leading-[0.8] md:text-[22vw]">
             TMS
           </div>
-          <p className="mt-4 text-center text-[12px] text-white/45">© {new Date().getFullYear()} KGSG · TMS, the Texotron Monitoring System · tms.in</p>
+          <p className="mt-4 text-center text-[12px] text-white/45">© {new Date().getFullYear()} KGSG · TMS Textile Solution · Texotron Monitoring System for air-jet weaving looms · {BRAND.site}</p>
           <p className="mt-1 text-center text-[11px] text-white/35">All machine figures on this page come from a sample shed simulated in your browser.</p>
         </footer>
       </div>
