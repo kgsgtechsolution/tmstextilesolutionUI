@@ -15,7 +15,7 @@ export const BRAND = {
 };
 
 export const CONTACT = {
-  email: 'hello@tms.in',
+  email: 'kgsgtechsolution@gmail.com',
   phone: '+91 00000 00000', // PLACEHOLDER
   instagram: { handle: '@tmstextilesolution.in', url: 'https://www.instagram.com/tmstextilesolution.in/' },
   hours: 'Mon–Sat · 09:00–19:00',
