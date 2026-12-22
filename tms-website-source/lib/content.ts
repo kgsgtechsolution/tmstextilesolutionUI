@@ -7,7 +7,8 @@ export const BRAND = {
   by: 'KGSG',
   product: 'TMS',
   productLong: 'Texotron Monitoring System',
-  site: 'tms.in',
+  site: 'tmstextilesolution.in',
+  url: 'https://tmstextilesolution.in/',
   tagline: 'Every loom in your shed, live on your phone',
   description:
     'TMS reads each loom’s own numbers — efficiency, rpm, cloth, stops and warp left — and turns your whole weaving shed into a live 3D twin on your phone, laptop and shed TV.',
