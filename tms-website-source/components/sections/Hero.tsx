@@ -19,7 +19,7 @@ export function Hero() {
       <div className="pointer-events-none absolute inset-x-0 top-0 h-[45%] bg-gradient-to-b from-[#050b16]/90 to-transparent md:hidden" />
       <div className="scrim-left pointer-events-none absolute inset-y-0 left-0 hidden w-[70%] md:block" />
 
-      <div className="relative mx-auto w-full max-w-[1400px] px-5 pb-10 md:px-10 md:pb-14">
+      <div className="relative mx-auto w-full max-w-[1400px] px-5 pb-10 pt-24 md:px-10 md:pb-14">
         <div className="grid items-end gap-10 lg:grid-cols-[1fr_360px]">
           <div className="pointer-events-auto max-w-[860px]">
             <motion.div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-black/30 px-3 py-1.5 text-[12px] text-white/80 backdrop-blur" initial={{ opacity: 0 }} animate={ready ? { opacity: 1 } : {}} transition={delay(0)}>
@@ -27,7 +27,7 @@ export function Hero() {
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-run opacity-60" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-run" />
               </span>
-              Texotron Monitoring System
+              TMS Textile Solution · Texotron Monitoring System
             </motion.div>
             <h1 className="display mt-5 text-[12vw] text-white sm:text-[60px] md:text-[80px] lg:text-[96px]" aria-label="Every loom in your shed, live on your phone.">
               {['Every loom in', 'your shed,'].map((line, i) => (
@@ -44,7 +44,7 @@ export function Hero() {
               </span>
             </h1>
             <motion.p className="mt-6 max-w-[600px] text-[16px] leading-relaxed text-white/75 md:text-[18px]" initial={{ opacity: 0, y: 16 }} animate={ready ? { opacity: 1, y: 0 } : {}} transition={delay(0.35)}>
-              TMS reads each loom&rsquo;s own numbers: efficiency, rpm, cloth woven, stops and warp left. One box in the shed, one live dashboard for the owner, the supervisor and every weaver.
+              TMS is a textile loom monitoring system. It reads each loom&rsquo;s own efficiency, rpm, cloth, stops and warp left. One box in the shed, one live dashboard for everyone.
             </motion.p>
             <motion.div className="mt-8 flex flex-wrap items-center gap-3" initial={{ opacity: 0, y: 16 }} animate={ready ? { opacity: 1, y: 0 } : {}} transition={delay(0.45)}>
               <button type="button" onClick={() => scrollToId('contact')} className="grad-btn group flex items-center gap-3 rounded-full py-3.5 pl-6 pr-4 text-[15px] font-semibold text-white transition hover:brightness-110">
